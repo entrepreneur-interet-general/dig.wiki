@@ -1,13 +1,12 @@
-**Mettre à jour la page Défi**
-
-Au cours du défi et à la fin, la page 
+**Mettre à jour les infos et la page de votre Défi**
 
 1. Créer une copie du site Entrepreneurs d'Intérêt Général
 Depuis votre compte Github, créer un Fork de [site-eig](https://github.com/entrepreneur-interet-general/site-eig)
-Vous le retrouverez ensuite dans vos Repositories de votre compte.
+Vous le retrouverez ensuite dans les _Repositories_ de votre compte.
 
-2. Mettre à jour le texte de présentation
-- Ouvrez la page de votre défis depuis le dossier [/défis](https://github.com/entrepreneur-interet-general/site-eig/tree/master/_defis)
+2. Modifier les contenus et les données du Défi
+Les données modifiables et où les trouver :
+- Texte de présentation : [/défis](https://github.com/entrepreneur-interet-general/site-eig/tree/master/_defis)
 - 
 
 3. Mettre à jour les données 
