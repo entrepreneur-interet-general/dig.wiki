@@ -8,9 +8,9 @@ Les données modifiables sur le défi sont le nom du projet, sa description, les
 
 - Chiffres clés et description des réalisations : [https://github.com/entrepreneur-interet-general/site-eig/blob/master/_data/defis.yml]
 Pour mettre à jour le fichier _data, rechercher le nom de votre défi puis ajouter _les chiffres clés_ 3 ou 4, et _les réalisations_, qui pointent vers 3 ou 4 productions. Le code ci-dessous est à saisir à la suite des données _mentors_. Pour les réalisations, le code doit indiquer l'emplacement de vos réalisations, en ligne ou le lien de vos documents chargés dans le dossier docs/DIG_Livrables pour les pdf.
-`key_figures:`
+<br>`key_figures:`
 <br>`  - amount: 00`
-`  - description: "quelque chose"`
+<br>`  - description: "quelque chose"`
 `projects:`
 `  - image: img/realisations/2019/NomduDefi_NomDuLivrable_AAAA`
 `  - title: "Titre du livrable"`
