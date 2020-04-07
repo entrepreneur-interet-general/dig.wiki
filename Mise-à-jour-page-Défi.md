@@ -11,26 +11,12 @@ Pour mettre à jour le fichier _data, rechercher le nom de votre défi puis ajou
 <br>`key_figures:`
 <br>`  - amount: 00`
 <br>`  - description: "quelque chose"`
-`projects:`
-`  - image: img/realisations/2019/NomduDefi_NomDuLivrable_AAAA`
-`  - title: "Titre du livrable"`
-`- description: "Description synthétique du livrable et ce qu'il présente"`
-`- url: https://entrepreneur-interet-general.etalab.gouv.fr/docs/DIG_livrables/NomduDefi_NomDuLivrable_MMAAAA`
-`- call_to_action: "Nom du bouton"`
-
-`  key_figures:`
-    `- amount: 33`
-      `description: "millions d'assurés AMELI"`
-    `- amount: 28`
-      `description: "agents impliqués sur le projet"`
-    `- amount: 14`
-      `description: "heurs d'immersion terrain"`
-    `- amount: 88`
-      `description: "entretiens qualitatifs"`
-  `projects:`
-    `- image:`
-
-
+<br>`projects:`
+<br>`  - image: img/realisations/2019/NomduDefi_NomDuLivrable_AAAA`
+<br>`  - title: "Titre du livrable"`
+<br>`  - description: "Description synthétique du livrable et ce qu'il présente"`
+<br>`  - url: https://entrepreneur-interet-general.etalab.gouv.fr/docs/DIG_livrables/NomduDefi_NomDuLivrable_MMAAAA`
+<br>`  - call_to_action: "Nom du bouton"`
 
 - Vignettes des réalisations : [https://github.com/entrepreneur-interet-general/site-eig/tree/master/img/realisations/2019]
 format jpg ou png de 700x400px nommé NomduDefi_NomDuLivrable sans accents, ni espaces
