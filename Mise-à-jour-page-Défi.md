@@ -18,6 +18,18 @@ Pour mettre à jour le fichier _data, rechercher le nom de votre défi puis ajou
 `- url: https://entrepreneur-interet-general.etalab.gouv.fr/docs/DIG_livrables/NomduDefi_NomDuLivrable_MMAAAA`
 `- call_to_action: "Nom du bouton"`
 
+`  key_figures:`
+    `- amount: 33`
+      `description: "millions d'assurés AMELI"`
+    `- amount: 28`
+      `description: "agents impliqués sur le projet"`
+    `- amount: 14`
+      `description: "heurs d'immersion terrain"`
+    `- amount: 88`
+      `description: "entretiens qualitatifs"`
+  `projects:`
+    `- image:`
+
 
 
 - Vignettes des réalisations : [https://github.com/entrepreneur-interet-general/site-eig/tree/master/img/realisations/2019]
