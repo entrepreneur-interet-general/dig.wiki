@@ -5,6 +5,7 @@ Les données modifiables sur le défi sont le nom du projet, sa description, les
 
 **Les données modifiables et où les trouver :**
 - Texte de présentation : [/défis](https://github.com/entrepreneur-interet-general/site-eig/tree/master/_defis)
+C'est ici que vous rappeler le contexte du défi, la méthode utilisée, votre apport sur le projet, et les impacts, suites et / ou ouvertures du projet.
 
 - Chiffres clés et description des réalisations : [_data](https://github.com/entrepreneur-interet-general/site-eig/blob/master/_data/defis.yml)
 <br>Pour mettre à jour les informations sur vos réalisations, éditer la page _data, rechercher le nom de votre défi puis ajouter 3 ou 4 _ chiffres clés_ représentatifs du projet, et _les livrables du défi_, qui pointent vers les réalisations (idéalement entre 2 et 6 livrables).
